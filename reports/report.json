@@ -1,0 +1,60 @@
+{
+    "generated_at": "2026-12-20T22:05:43.680238+03:00",
+    "total_events": 6,
+    "analyzed_ips": 3,
+    "results": [
+        {
+            "src_ip": "203.0.113.50",
+            "events_count": 3,
+            "ports": [
+                445,
+                3389
+            ],
+            "suspicious_ports": [
+                445,
+                3389
+            ],
+            "risk_score": 9,
+            "risk_level": "High",
+            "action": "SIMULATED BLOCK",
+            "sources": [
+                "Suricata",
+                "Zeek"
+            ]
+        },
+        {
+            "src_ip": "192.168.1.15",
+            "events_count": 2,
+            "ports": [
+                22,
+                443
+            ],
+            "suspicious_ports": [
+                22
+            ],
+            "risk_score": 7,
+            "risk_level": "High",
+            "action": "SIMULATED BLOCK",
+            "sources": [
+                "Suricata",
+                "Zeek"
+            ]
+        },
+        {
+            "src_ip": "198.51.100.77",
+            "events_count": 1,
+            "ports": [
+                23
+            ],
+            "suspicious_ports": [
+                23
+            ],
+            "risk_score": 2,
+            "risk_level": "Low",
+            "action": "ALLOW",
+            "sources": [
+                "Suricata"
+            ]
+        }
+    ]
+}

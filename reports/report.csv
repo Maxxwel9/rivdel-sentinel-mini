@@ -1,0 +1,4 @@
+src_ip,events_count,ports,suspicious_ports,risk_score,risk_level,action,sources
+203.0.113.50,3,"445, 3389","445, 3389",9,High,SIMULATED BLOCK,"Suricata, Zeek"
+192.168.1.15,2,"22, 443",22,7,High,SIMULATED BLOCK,"Suricata, Zeek"
+198.51.100.77,1,23,23,2,Low,ALLOW,Suricata

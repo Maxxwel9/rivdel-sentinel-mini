@@ -1,0 +1,29 @@
+[
+  {
+    "timestamp": "2026-12-20T10:03:00",
+    "event_type": "connection",
+    "src_ip": "203.0.113.50",
+    "dest_ip": "10.0.0.10",
+    "dest_port": 3389,
+    "service": "rdp",
+    "status": "S0"
+  },
+  {
+    "timestamp": "2026-12-20T10:04:00",
+    "event_type": "connection",
+    "src_ip": "203.0.113.50",
+    "dest_ip": "10.0.0.10",
+    "dest_port": 445,
+    "service": "smb",
+    "status": "S0"
+  },
+  {
+    "timestamp": "2026-12-20T10:05:00",
+    "event_type": "connection",
+    "src_ip": "192.168.1.15",
+    "dest_ip": "10.0.0.10",
+    "dest_port": 443,
+    "service": "https",
+    "status": "SF"
+  }
+]
